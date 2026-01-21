@@ -1,0 +1,11 @@
+package com.blogapp.constants;
+
+public enum SMSTYPE {
+    REGISTRATION_OTP,
+    LOGIN_OTP,    
+    BUYER_REGISTRATION_SUCCESS,
+    SELLER_REGISTRATION_SUCCESS, 
+    USER_REGISTRATION_SUCCESS,
+    FORGOT_PASSWORD_OTP 
+}
+
